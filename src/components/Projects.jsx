@@ -5,22 +5,22 @@ export default function Projects(){
     {
       title: 'Job Portal Application',
       category: 'Full Stack',
-      tech: ['Spring Boot', 'Spring Security', 'JWT', 'OAuth2', 'Apache Tika', 'Spring Mail', 'MySQL'],
-      description: 'Built a complete job portal with Spring Boot, Spring Security, JWT authentication, and OAuth2 integration. Implemented resume parsing using Apache Tika, email notifications with Spring Mail, and referral system with MySQL database.',
+      tech: ['React', 'TypeScript', 'Spring Boot', 'Spring Security', 'JWT', 'OAuth2', 'Kafka', 'PostgreSQL', 'Flyway', 'Apache Tika'],
+      description: 'Built a full-stack job portal with a React (TypeScript) frontend and Spring Boot backend, secured with Spring Security, JWT, and OAuth2 login, with role-based access for candidates, recruiters, and admins. Implemented resume parsing using Apache Tika, a referral system, and email and in-app notifications driven by Kafka (transactional outbox, idempotent consumers, dead-letter topics), on PostgreSQL with Flyway migrations.',
       link: 'https://github.com/CodeWithAsmit/Java_Projects'
     },
     {
       title: 'Microservices Quiz Platform',
       category: 'Distributed Systems',
       tech: ['Spring Cloud Gateway', 'Eureka Server', 'OpenFeign', 'Spring Boot'],
-      description: 'Designed microservices architecture with Spring Cloud Gateway for API routing, Eureka Server for service discovery, and OpenFeign for inter-service communication between Quiz and Question services.',
+      description: 'Designed a microservices architecture using Spring Cloud (Gateway, Eureka, OpenFeign) for API routing, service discovery, and inter-service communication between Quiz and Question services.',
       link: 'https://github.com/CodeWithAsmit/Java_Projects'
     },
     {
       title: 'Kafka Event Streaming',
       category: 'Event-Driven',
       tech: ['Spring Kafka', 'Docker Compose', 'Zookeeper'],
-      description: 'Implemented real-time event streaming with Spring Kafka, featuring dynamic consumer management, topic partitioning, and producer/consumer APIs containerized with Docker Compose.',
+      description: 'Implemented real-time event streaming using Spring Kafka, featuring dynamic consumer management, topic partitioning, and containerized producer/consumer APIs with Docker Compose.',
       link: 'https://github.com/CodeWithAsmit/Java_Projects'
     }
   ]

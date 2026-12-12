@@ -4,39 +4,39 @@ export default function Skills(){
   const skillCategories = [
     {
       title: 'Languages',
-      skills: ['Java', 'Python', 'JavaScript', 'TypeScript', 'C', 'C++', 'PHP', 'Pro*C', 'SQL', 'Bash/Shell Scripting']
-    },
-    {
-      title: 'Backend',
-      skills: ['Spring Boot', 'Spring Security', 'Spring Data JPA', 'Spring AOP', 'Spring Cloud', 'Apache Kafka', 'Node.js', 'Express.js', 'Microservices', 'REST APIs']
+      skills: ['Java', 'Python', 'C', 'PRO*C', 'JavaScript', 'TypeScript', 'SQL']
     },
     {
       title: 'Frontend',
-      skills: ['React.js', 'React Router', 'React Context', 'Bootstrap', 'HTML5', 'CSS3']
+      skills: ['React.js', 'Bootstrap', 'HTML5', 'CSS3']
+    },
+    {
+      title: 'Backend',
+      skills: ['Spring Boot', 'Spring Cloud', 'Java EE', 'EJB', 'Tuxedo', 'FastAPI', 'Microservices', 'Batch Processing']
+    },
+    {
+      title: 'APIs & Messaging',
+      skills: ['REST APIs', 'JAX-RS', 'Swagger/OpenAPI', 'Kafka']
+    },
+    {
+      title: 'Security & Auth',
+      skills: ['Spring Security', 'OAuth2', 'OIDC', 'JWT', 'Entra ID (Azure AD)']
     },
     {
       title: 'Databases',
-      skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Oracle']
+      skills: ['PostgreSQL', 'MongoDB', 'Oracle']
     },
     {
       title: 'Cloud & DevOps',
-      skills: ['AWS (EC2, RDS, IAM)', 'Docker', 'GitHub Actions', 'Git', 'CI/CD Pipelines']
+      skills: ['AWS', 'Docker', 'Git', 'Perforce', 'GitHub Actions', 'CI/CD', 'Linux', 'Cron']
     },
     {
-      title: 'Security',
-      skills: ['MS Entra (Azure AD)', 'OAuth2/OIDC', 'JWT', 'Role-Based Access Control', 'SSL/TLS']
+      title: 'Testing & Practices',
+      skills: ['TestNG', 'Unit Testing', 'Regression Testing', 'Test Automation', 'Jira', 'Agile/Scrum']
     },
     {
-      title: 'Testing',
-      skills: ['Rest Assured', 'API Testing', 'Test Automation', 'Integration Testing']
-    },
-    {
-      title: 'AI Tools',
-      skills: ['FAISS Vector DB', 'Sentence Transformers', 'Pandas', 'MCP Servers', 'Cursor AI']
-    },
-    {
-      title: 'Tools & Methods',
-      skills: ['Maven', 'Vite', 'Lombok', 'Tuxedo', 'Linux', 'Agile/Scrum']
+      title: 'AI & GenAI',
+      skills: ['Agentic AI', 'AI Agents', 'Multi-Agent Orchestration', 'LLM Applications', 'Prompt Engineering', 'RAG', 'Tool Calling', 'Cursor CLI & SDK', 'Model Context Protocol (MCP)', 'FAISS', 'Vector Databases']
     },
     {
       title: 'CS Fundamentals',
@@ -46,7 +46,7 @@ export default function Skills(){
 
   return (
     <section id="skills" className="mb-5">
-      <h3 className="mb-4">Technologies and Skills</h3>
+      <h3 className="mb-4">Technical Skills</h3>
       <div className="row g-3">
         {skillCategories.map((category, idx) => (
           <div key={idx} className="col-md-6">

@@ -24,7 +24,7 @@ export default function Navbar({ theme, setTheme }) {
         <img src={profileImg} alt="Asmit" width="48" height="48" className="rounded-circle me-2" />
           <div>
             <div className="fw-bold">Asmit Mohan</div>
-            <small className="text-muted">Software Engineer</small>
+            <small className="text-muted">AI Platform Engineer</small>
           </div>
         </a>
 
